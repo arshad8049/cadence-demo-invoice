@@ -10,6 +10,10 @@ test('tax on $20.00 is $1.65', () => {
   assert.equal(tax(2000), 165);
 });
 
+test('tax rounds a half cent up: $10.00 -> $0.83', () => {
+  assert.equal(tax(1000), 83);
+});
+
 test('invoice adds tax and shipping to the subtotal', () => {
   assert.deepEqual(invoice([{ priceCents: 2000, qty: 2 }]), { subtotal: 4000, tax: 330, total: 4929 });
 });

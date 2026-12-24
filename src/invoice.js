@@ -9,7 +9,7 @@ export function subtotal(items) {
 
 // Tax is computed on the item subtotal and rounded half-up to the cent.
 export function tax(subtotalCents) {
-  return Math.floor(subtotalCents * TAX_RATE);
+  return Math.round(subtotalCents * TAX_RATE);
 }
 
 export function shipping(subtotalCents) {
