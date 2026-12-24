@@ -1,0 +1,9 @@
+{
+  "name": "invoice-js-demo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Tiny invoice calculator used as the Quarterback Cadence demo repo (KAN-131). No dependencies.",
+  "type": "module",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" }
+}
