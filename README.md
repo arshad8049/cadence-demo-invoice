@@ -7,5 +7,5 @@ rounded half-up to the cent.
 node --test
 ```
 
-Demo material for the Quarterback Cadence release test (KAN-131). Branches: `main` (baseline),
-`add-shipping` (the change under review), `fix-rounding` (the fix, on top of `add-shipping`).
+Demo project for [Quarterback Cadence](https://cadence-staging.velorallc.workers.dev): save the
+request in `CADENCE-REQUEST.md` before coding, then review pull requests against it.

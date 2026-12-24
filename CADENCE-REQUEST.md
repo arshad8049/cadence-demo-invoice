@@ -9,7 +9,7 @@ Add shipping without changing tax rounding
 
 ## Repository
 
-`<owner>/invoice-js-demo` (the public demo repo, once the owner publishes it; not published yet)
+`arshad8049/cadence-demo-invoice`
 
 ## Description (the original request)
 
