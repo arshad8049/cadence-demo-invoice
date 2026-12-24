@@ -1,5 +1,7 @@
 // Invoice calculator. All money is integer cents.
 export const TAX_RATE = 0.0825;
+export const FREE_SHIPPING_OVER_CENTS = 5000;
+export const SHIPPING_CENTS = 599;
 
 export function subtotal(items) {
   return items.reduce((sum, item) => sum + item.priceCents * item.qty, 0);
@@ -10,10 +12,14 @@ export function tax(subtotalCents) {
   return Math.round(subtotalCents * TAX_RATE);
 }
 
+export function shipping(subtotalCents) {
+  return subtotalCents > FREE_SHIPPING_OVER_CENTS ? 0 : SHIPPING_CENTS;
+}
+
 export function invoice(items) {
   const sub = subtotal(items);
   const t = tax(sub);
-  return { subtotal: sub, tax: t, total: sub + t };
+  return { subtotal: sub, tax: t, total: sub + t + shipping(sub) };
 }
 
 export function formatCents(cents) {
