@@ -1,5 +1,5 @@
 // Invoice calculator. All money is integer cents.
-export const TAX_RATE = 0.0825;
+export const TAX_RATE = 0.085;
 export const FREE_SHIPPING_OVER_CENTS = 5000;
 export const SHIPPING_CENTS = 599;
 
