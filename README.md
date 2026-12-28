@@ -9,5 +9,3 @@ node --test
 
 Demo project for [Quarterback Cadence](https://cadence-staging.velorallc.workers.dev): save the
 request in `CADENCE-REQUEST.md` before coding, then review pull requests against it.
-
-<!-- Cadence staging check (KAN-146): automatic re-review test commit, docs only. -->
